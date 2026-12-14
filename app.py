@@ -6,7 +6,7 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         response = {
-            "message": "Hello from my FIRST CI/CD PIPELINE!",
+            "message": "Hello I'm Kimson",
             "hostname": socket.gethostname(),
             "status": "healthy"
         }
